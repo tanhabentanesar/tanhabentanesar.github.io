@@ -55,29 +55,22 @@ const count=x=>{const n=+x.dataset.n;if(calm||n<2)return;const t0=performance.no
 const seen=new IntersectionObserver(es=>es.forEach(q=>{if(!q.isIntersecting)return;const x=q.target;seen.unobserve(x);if(x.dataset.type!==undefined)type(x,x.dataset.slow!==undefined?()=>roles():null);else if(x.dataset.n)count(x);else x.classList.add('in')}),{threshold:.1});
 
 
-// anything marked .near trembles when the pointer comes close, or when it reaches the middle of a phone screen
-const buzz=c=>{if(calm||c.dataset.b)return;c.dataset.b=1;c.classList.add('buzz');setTimeout(()=>{c.classList.remove('buzz')},520);setTimeout(()=>{delete c.dataset.b},1500)};
-const mid=new IntersectionObserver(es=>es.forEach(q=>q.isIntersecting&&setTimeout(()=>buzz(q.target),450)),{rootMargin:'-46% 0px -46% 0px'});
-let near=[],busy=false;
-addEventListener('pointermove',v=>{if(v.pointerType!=='mouse'||busy)return;busy=true;requestAnimationFrame(()=>{busy=false;near.forEach(c=>{const r=c.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;const dx=Math.max(r.left-v.clientX,0,v.clientX-r.right),dy=Math.max(r.top-v.clientY,0,v.clientY-r.bottom),close=dx*dx+dy*dy<1600;if(close&&!c._c)buzz(c);c._c=close})})},{passive:true});
+// boxes that stand in a row come in from the right and the left by turns
+A('.jb ul,.sk,.ed,.q,.me,.nums,.reels,.wall,.mos,.refs,.doors,.eth,.ls,.ct dl').forEach(g=>[...g.children].forEach((c,i)=>{c.classList.remove('l','r');c.classList.add('rv',i%2?'l':'r');c.style.setProperty('--i',i%4)}));
 
 let now='';
 const stop=()=>A('video').forEach(v=>v.pause());
-const show=k=>{now=k;stop();A('.view').forEach(v=>v.classList.toggle('on',v.id==='v-'+k));A('#nav a').forEach(a=>a.hash==='#'+k?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+const show=k=>{const first=!now;now=k;stop();A('.view').forEach(v=>v.classList.toggle('on',v.id==='v-'+k));A('#nav a').forEach(a=>a.hash==='#'+k?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
  const n=order[(order.indexOf(k)+1)%order.length],v=$('v-'+k);$('nx').href='#'+n;$('nxt').textContent=name[n];
  turn++;$('ty').textContent='';A('.ro .on').forEach(c=>c.classList.remove('on'));A('.ch.s',v).forEach(c=>c.classList.remove('s'));A('.in',v).forEach(c=>c.classList.remove('in'));
- scrollTo(0,0);A('.rv,.ph,[data-type],[data-n]',v).forEach(x=>{seen.unobserve(x);seen.observe(x)});near.forEach(c=>mid.unobserve(c));near=A('.near',v);if(matchMedia('(hover:none)').matches)near.forEach(c=>mid.observe(c));onS();
- if(window.gtag)gtag('event','page_view',{page_title:name[k],page_location:location.href})};
+ scrollTo(0,0);A('.rv,.ph,[data-type],[data-n]',v).forEach(x=>{seen.unobserve(x);seen.observe(x)});onS();
+ if(window.gtag&&!first)gtag('event','page_view',{page_title:name[k],page_location:location.href})};
 const route=()=>{const k=!now?'home':order.includes(location.hash.slice(1))?location.hash.slice(1):'home';$('nav').classList.remove('open');$('mb').setAttribute('aria-expanded','false');$('mb').textContent='Menu';if(k===now){scrollTo(0,0);return}if(!now||calm)return show(k);const w=$('wipe');w.textContent=name[k];w.classList.remove('go');void w.offsetWidth;w.classList.add('go');setTimeout(()=>show(k),430)};
 const onS=()=>{const m=document.documentElement.scrollHeight-innerHeight;$('bar').style.transform=`scaleX(${m>0?scrollY/m:0})`;$('top').classList.toggle('sc',scrollY>40||now==='cv');$('top').classList.toggle('hm',now==='home'&&scrollY<innerHeight*.75);
 };
 addEventListener('scroll',onS,{passive:true});addEventListener('hashchange',route);if('scrollRestoration' in history)history.scrollRestoration='manual';
 document.addEventListener('click',v=>{const a=v.target.closest('a[href^="#"]');if(!a)return;const k=a.hash.slice(1);if(!order.includes(k))return;v.preventDefault();if(k===now)return scrollTo({top:0,behavior:calm?'auto':'smooth'});try{location.hash=k}catch{}setTimeout(()=>{if(now!==k&&location.hash!=='#'+k)show(k)},600)});
 $('mb').addEventListener('click',()=>{const o=$('nav').classList.toggle('open');$('mb').setAttribute('aria-expanded',o);$('mb').textContent=o?'Close':'Menu'});
-
-if(!calm){
- A('.tilt').forEach(c=>{c.addEventListener('pointermove',v=>{if(v.pointerType!=='mouse')return;const r=c.getBoundingClientRect(),b=r.width>800?3:7;c.style.setProperty('--ry',((v.clientX-r.left)/r.width-.5)*b+'deg');c.style.setProperty('--rx',(.5-(v.clientY-r.top)/r.height)*b+'deg')});c.addEventListener('pointerleave',()=>{c.style.setProperty('--rx','0deg');c.style.setProperty('--ry','0deg')})});
-}
 
 // background, seen only on the pastel parts of the page: very small snow, and a few stars
 {const cv=$('sky'),g=cv.getContext('2d');let W,H,P=[],last=0;
