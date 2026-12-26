@@ -12,14 +12,14 @@ window.SITE = {
   "I turn ideas into films, slides and stories."
  ],
  "photos": {
-  "cover": "img/grad.webp",
+  "cover": "grad.webp",
   "coverPosition": "12",
-  "cvPhoto": "img/cvphoto.jpg",
-  "letter": "img/letter.webp",
-  "certificate": "img/gold.webp",
-  "researchCard": "img/canal.webp",
-  "workCard": "img/deck1.webp",
-  "creativeCard": "img/bijoy.webp"
+  "cvPhoto": "cvphoto.jpg",
+  "letter": "letter.webp",
+  "certificate": "gold.webp",
+  "researchCard": "canal.webp",
+  "workCard": "deck1.webp",
+  "creativeCard": "bijoy.webp"
  },
  "contact": {
   "email": "tanha.benta.nesar@gmail.com",
@@ -53,16 +53,16 @@ window.SITE = {
  },
  "thesisSlides": [
   {
-   "image": "img/slide1.webp"
+   "image": "slide1.webp"
   },
   {
-   "image": "img/slide2.webp"
+   "image": "slide2.webp"
   },
   {
-   "image": "img/slide3.webp"
+   "image": "slide3.webp"
   },
   {
-   "image": "img/slide4.webp"
+   "image": "slide4.webp"
   }
  ],
  "method": [
@@ -85,42 +85,42 @@ window.SITE = {
  ],
  "settlementPhotos": [
   {
-   "image": "img/lane.webp",
+   "image": "lane.webp",
    "caption": "The river took their land. This lane became their address."
   },
   {
-   "image": "img/canal.webp",
+   "image": "canal.webp",
    "caption": "They left one river behind, and now they live beside this water."
   },
   {
-   "image": "img/roof.webp",
+   "image": "roof.webp",
    "caption": "Bamboo, tin and rope: what home is made of now."
   },
   {
-   "image": "img/duck.webp",
+   "image": "duck.webp",
    "caption": "Everyone’s way in, everyone’s way out."
   },
   {
-   "image": "img/ducks.webp",
+   "image": "ducks.webp",
    "caption": "A little of village life, kept alive in the city."
   }
  ],
  "fieldPhotos": [
   {
-   "image": "img/group.webp",
+   "image": "group.webp",
    "caption": "One mat, one circle, and time for every voice"
   },
   {
-   "image": "img/interview.webp",
+   "image": "interview.webp",
    "caption": "A story told face to face, at the storyteller’s own pace"
   },
   {
-   "image": "img/listening.webp",
+   "image": "listening.webp",
    "caption": "Some answers begin with silence"
   }
  ],
  "expert": {
-  "image": "img/rasel.webp",
+  "image": "rasel.webp",
   "title": "In conversation with Ahmed Rasel",
   "text": "For the thesis I held an in-depth expert interview with Ahmed Rasel, who has photographed riverbank erosion across Bangladesh."
  },
@@ -137,7 +137,7 @@ window.SITE = {
     "Academic & Content Management: Oversee the planning, development, and timely delivery of academic content, including classes, exams, slides, promotional content, and other learning resources. Coordinate teacher selection and ensure academic quality.",
     "Student Experience & Engagement: Ensure a seamless student experience by addressing student concerns, coordinating with relevant teams for issue resolution, managing student communications, and driving engagement across paid student communities."
    ],
-   "logo": "img/logo-10ms.webp"
+   "logo": "logo-10ms.webp"
   },
   {
    "when": "16 August to December 2026",
@@ -155,7 +155,7 @@ window.SITE = {
     "Moderators: Assign and follow up on tasks with community moderators to maintain engagement and timely student support.",
     "Product support: Assist the CX team by providing product briefings and helping resolve product-related queries."
    ],
-   "logo": "img/logo-10ms.webp"
+   "logo": "logo-10ms.webp"
   },
   {
    "when": "14 March to 2 August 2025",
@@ -167,7 +167,7 @@ window.SITE = {
     "Writing: Researched and wrote blog, social media and promotional content.",
     "Recognition: Awarded the Gold Certificate for outstanding performance."
    ],
-   "logo": "img/logo-ysse.webp"
+   "logo": "logo-ysse.webp"
   }
  ],
  "skills": [
@@ -192,65 +192,65 @@ window.SITE = {
   {
    "title": "Victory Day, 16 December",
    "text": "An animated poster for Bijoy Dibosh",
-   "video": "vid/bijoy.mp4",
-   "poster": "img/bijoy.webp"
+   "video": "bijoy.mp4",
+   "poster": "bijoy.webp"
   },
   {
    "title": "A train to Class 9",
    "text": "Story reel: a student boards the 2027 journey",
-   "video": "vid/r29_1.mp4",
-   "poster": "img/r29_1.webp"
+   "video": "r29_1.mp4",
+   "poster": "r29_1.webp"
   },
   {
    "title": "Who needs what?",
    "text": "Character reel on choosing the right subjects",
-   "video": "vid/r29_2.mp4",
-   "poster": "img/r29_2.webp"
+   "video": "r29_2.mp4",
+   "poster": "r29_2.webp"
   },
   {
    "title": "Class 10 begins",
    "text": "Story reel for new Class 10 students",
-   "video": "vid/r28_1.mp4",
-   "poster": "img/r28_1.webp"
+   "video": "r28_1.mp4",
+   "poster": "r28_1.webp"
   }
  ],
  "posters": [
   {
    "title": "Class 9 Science",
-   "image": "img/post1.webp"
+   "image": "post1.webp"
   },
   {
    "title": "Class 9 Business Studies",
-   "image": "img/post2.webp"
+   "image": "post2.webp"
   },
   {
    "title": "Class 9 Bangla, English, ICT and Math",
-   "image": "img/post3.webp"
+   "image": "post3.webp"
   },
   {
    "title": "Live class screen: short break",
-   "image": "img/scr1.webp"
+   "image": "scr1.webp"
   },
   {
    "title": "Live class screen: starting in 5 minutes",
-   "image": "img/scr2.webp"
+   "image": "scr2.webp"
   },
   {
    "title": "Live class screen: prayer break",
-   "image": "img/scr3.webp"
+   "image": "scr3.webp"
   }
  ],
  "slides": [
   {
    "title": "What is new in OB 27",
    "text": "An interactive web slide deck in Bangla that introduces new course features to students.",
-   "image": "img/deck1.webp",
+   "image": "deck1.webp",
    "link": "https://ob27-new-inclusion.netlify.app"
   },
   {
    "title": "Parents meeting, SSC 27",
    "text": "A 27-slide web presentation for a parents meeting in November 2026, shown here by its cover.",
-   "image": "img/deck2.webp",
+   "image": "deck2.webp",
    "link": ""
   }
  ],
@@ -273,21 +273,21 @@ window.SITE = {
    "title": "BSS in Anthropology",
    "place": "BRAC University",
    "result": "CGPA 3.40 out of 4.00",
-   "logo": "img/logo-brac.webp"
+   "logo": "logo-brac.webp"
   },
   {
    "year": "2020",
    "title": "Higher Secondary Certificate",
    "place": "Holy Cross College, Business Studies",
    "result": "GPA 4.83 out of 5.00",
-   "logo": "img/logo-hcc.webp"
+   "logo": "logo-hcc.webp"
   },
   {
    "year": "2018",
    "title": "Secondary School Certificate",
    "place": "Holy Cross Girls’ High School, Business Studies",
    "result": "GPA 4.56 out of 5.00",
-   "logo": "img/logo-hcs.webp"
+   "logo": "logo-hcs.webp"
   }
  ],
  "training": [
