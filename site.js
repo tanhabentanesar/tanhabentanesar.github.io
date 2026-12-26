@@ -91,6 +91,9 @@ if(!calm){
  $('stage').addEventListener('click',v=>{const x=v.target.closest('button');if(!x)return;f=x.dataset.p==='0'?(f+1)%n:+x.dataset.s;set()});
  if(!calm)new IntersectionObserver(q=>{clearInterval(tm);if(q[0].isIntersecting)tm=setInterval(next,4200)}).observe($('stage'))}
 
+// pictures cannot be saved by right click or by dragging
+document.addEventListener('contextmenu',v=>{if(v.target.closest('img,video,svg,[data-full],.cov'))v.preventDefault()});
+document.addEventListener('dragstart',v=>{if(v.target.closest('img'))v.preventDefault()});
 $('chain').addEventListener('click',v=>{const b=v.target.closest('button');if(b)A('button',$('chain')).forEach(x=>x.setAttribute('aria-expanded',x===b))});
 const film=$('film');let sx=0,sl=0,mv=0,dn=false;
 film.addEventListener('pointerdown',v=>{if(v.pointerType==='mouse'){dn=true;sx=v.clientX;sl=film.scrollLeft}mv=0});

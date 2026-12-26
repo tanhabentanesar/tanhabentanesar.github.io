@@ -27,7 +27,7 @@ window.SITE = {
   "facebook": "https://www.facebook.com/share/1nKL8tf7q4/",
   "certificates": "https://drive.google.com/drive/folders/1Rl0O6vayjCDEvW7F3q5NJ6jK7stF1UDr?usp=sharing"
  },
- "analyticsId": "",
+ "analyticsId": "G-Q95X9J7BKR",
  "intro": {
   "research": "I listen to young people whose homes were taken by the river, and study what disappears along with the land.",
   "work": "I coordinate learning programs from the first plan to the last class, bringing people, content and timelines together.",
