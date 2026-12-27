@@ -353,5 +353,22 @@ window.SITE = {
   "headline": "Research | Program Coordination | Content Writing",
   "address": "Mirpur, Dhaka 1216, Bangladesh",
   "profile": "Anthropology graduate from BRAC University with a minor in Sociology and experience in academic program coordination, content writing and qualitative field research. Currently a Project Executive at 10 Minute School, working with cross-functional teams, teachers and students. Conducted 30 interviews during fieldwork in Dhaka’s informal settlements and co-authored a chapter abstract selected for an international book proposal. Organized, clear in communication, and comfortable working both in the field and in an office team."
+ },
+ "papers": [
+  {"art": "smell", "kind": "Observation essay, CST201", "title": "Smell-scape of Dhaka", "text": "A market, a lake and a row of flower shops, known by their smell before they are seen."},
+  {"art": "ash", "kind": "Anthropology paper, ANT420", "title": "Faith without certainty: Ash, Silence and Care", "text": "An imagined river people and the faith they make after a flood, written as an ethnography."},
+  {"art": "sleep", "kind": "Psychology survey report, PSY101", "title": "The Impact of Academic Pressure on Sleep Patterns Among University Students", "text": "A small survey on what exam weeks do to sleep, in public and private universities."},
+  {"art": "attar", "kind": "Field project, CST201", "title": "Navigating Tradition and Innovation: Mirpur’s attar shops", "text": "Three small perfume shops, an old craft, and a market that is moving online."},
+  {"art": "line", "kind": "Kinship essay", "title": "Generational Transitions: family genealogy through a Marxist feminist lens", "text": "Four generations of one family, read through schooling, work and gender."}
+ ],
+ "story": {
+  "title": "One project, four stations",
+  "text": "How the short films for students moving up to Class 9 and Class 10 in 2027 were made at 10 Minute School.",
+  "stops": [
+   ["The problem", "Students were finishing one class and choosing the next. What they needed to know sat in long course documents."],
+   ["The idea", "A train from 2026 to 2027. Each episode is a station, and each station explains one part of the new class."],
+   ["The making", "Scripts, teacher characters, voice and music, joined scene by scene. Every date and course fact checked before it went in."],
+   ["The result", "A set of short films, covers and captions, each prepared for its own group of students."]
+  ]
  }
 };
