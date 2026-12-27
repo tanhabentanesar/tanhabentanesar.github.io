@@ -6,10 +6,10 @@ window.SITE = {
   "Content creator"
  ],
  "typed": [
-  "I study what people lose when a river takes their land.",
-  "I listen first, and then I write.",
-  "I coordinate learning programs at 10 Minute School.",
-  "I turn ideas into films, slides and stories."
+  "What do people lose when a river takes their land?",
+  "Listening first. Writing after.",
+  "Keeping learning programs on time at 10 Minute School.",
+  "Turning ideas into films, slides and stories."
  ],
  "photos": {
   "cover": "grad.webp",
@@ -29,11 +29,11 @@ window.SITE = {
  },
  "analyticsId": "G-Q95X9J7BKR",
  "intro": {
-  "research": "I listen to adolescents whose homes were taken by the river, and study what disappears along with the land.",
-  "work": "I coordinate learning programs from the first plan to the last class, bringing people, content and timelines together.",
-  "creative": "I turn lessons and campaigns into things students want to watch, click and share.",
-  "credentials": "My education, my training, and a recommendation from the founder of YSSE.",
-  "contact": "I am open to research and program roles. Write to me, and I will be glad to talk."
+  "research": "When a river takes a home, more than land disappears. My research begins there, with the adolescents who lived through it.",
+  "work": "From the first plan to the last class: bringing people, content and timelines together.",
+  "creative": "Lessons and campaigns, made into things students want to watch, click and share.",
+  "credentials": "Education, training, and a recommendation from the founder of YSSE.",
+  "contact": "Open to research and program roles. A message is always welcome."
  },
  "chapter": {
   "status": "Book chapter in development",
@@ -122,7 +122,7 @@ window.SITE = {
  "expert": {
   "image": "rasel.webp",
   "title": "In conversation with Ahmed Rasel",
-  "text": "For the thesis I held an in-depth expert interview with Ahmed Rasel, who has photographed riverbank erosion across Bangladesh."
+  "text": "Ahmed Rasel has photographed riverbank erosion across Bangladesh. His in-depth interview brought an expert’s view to the thesis."
  },
  "jobs": [
   {
@@ -217,7 +217,7 @@ window.SITE = {
  "film": {
   "youtube": "v3V02Ek34fQ",
   "title": "In search of the precious black diamond treasure of fragrance",
-  "text": "Agarwood is the dark, scented wood that attar is made from. For a course at BRAC University (CST201), Afia and I went to Moulvibazar, Sylhet, and talked to the people who work with it. This is the video story we made together.",
+  "text": "Agarwood is the dark, scented wood that attar is made from. This video story, made with Afia for a course at BRAC University (CST201), goes to Moulvibazar, Sylhet, to meet the people who work with it.",
   "credit": "Made with Afia Sayara. 8 minutes 36 seconds, with English subtitles."
  },
  "posters": [
