@@ -287,7 +287,7 @@ window.SITE = {
  "education": [
   {
    "year": "2026",
-   "title": "BSS in Anthropology",
+   "title": "BSS in Anthropology, minor in Sociology",
    "place": "BRAC University",
    "result": "CGPA 3.40 out of 4.00",
    "logo": "logo-brac.webp"
@@ -352,6 +352,6 @@ window.SITE = {
  "cv": {
   "headline": "Research | Program Coordination | Content Writing",
   "address": "Mirpur, Dhaka 1216, Bangladesh",
-  "profile": "Anthropology graduate from BRAC University with experience in academic program coordination, content writing and qualitative field research. Currently a Project Executive at 10 Minute School, working with cross-functional teams, teachers and students. Conducted 30 interviews during fieldwork in Dhaka’s informal settlements and co-authored a chapter abstract selected for an international book proposal. Organized, clear in communication, and comfortable working both in the field and in an office team."
+  "profile": "Anthropology graduate from BRAC University with a minor in Sociology and experience in academic program coordination, content writing and qualitative field research. Currently a Project Executive at 10 Minute School, working with cross-functional teams, teachers and students. Conducted 30 interviews during fieldwork in Dhaka’s informal settlements and co-authored a chapter abstract selected for an international book proposal. Organized, clear in communication, and comfortable working both in the field and in an office team."
  }
 };
