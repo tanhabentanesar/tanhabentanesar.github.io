@@ -115,6 +115,10 @@ window.SITE = {
    "caption": "A story told face to face, at the storyteller’s own pace"
   },
   {
+   "image": "talking.webp",
+   "caption": "Questions on paper, answers in her own words"
+  },
+  {
    "image": "listening.webp",
    "caption": "Some answers begin with silence"
   }
@@ -217,8 +221,14 @@ window.SITE = {
  "film": {
   "youtube": "v3V02Ek34fQ",
   "title": "In search of the precious black diamond treasure of fragrance",
-  "text": "Agarwood is the dark, scented wood that attar is made from. This video story, made with Afia for a course at BRAC University (CST201), goes to Moulvibazar, Sylhet, to meet the people who work with it.",
-  "credit": "Made with Afia Sayara. 8 minutes 36 seconds, with English subtitles."
+  "text": "Agarwood is the dark, scented wood that attar is made from. In February 2024 the whole CST201 class travelled from BRAC University to Moulvibazar, Sylhet, to learn about it. The class split into teams for the interviews. This story, by the team of Tanha and Afia, follows the wood from the tree to the oil, through the traders and workers who handle it.",
+  "credit": "Made with Afia Sayara. 8 minutes 36 seconds, with English subtitles.",
+  "photos": [
+   {"image": "film1.webp", "caption": "A conversation about what the visit revealed"},
+   {"image": "film2.webp", "caption": "Women separate the dark wood from the pale, piece by piece"},
+   {"image": "film3.webp", "caption": "Split agarwood. The dark marks are the precious part"},
+   {"image": "film4.webp", "caption": "The team with the people who shared their work"}
+  ]
  },
  "posters": [
   {
