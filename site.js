@@ -75,8 +75,8 @@ $('mb').addEventListener('click',()=>{const o=$('nav').classList.toggle('open');
 
 // background, seen only on the pastel parts of the page: very small snow, and a few stars
 {const cv=$('sky'),g=cv.getContext('2d');let W,H,P=[],last=0;
- const size=()=>{const d=Math.min(devicePixelRatio||1,2);W=innerWidth;H=innerHeight;cv.width=W*d;cv.height=H*d;g.setTransform(d,0,0,d,0,0);P=Array.from({length:W<700?50:130},(_,i)=>({x:Math.random()*W,y:Math.random()*H,s:i%3===0,c:i%2?'58,62,140':'168,62,112',r:.8+Math.random()*1.5,v:.1+Math.random()*.25,a:Math.random()*6.3}))};
- const paint=()=>{g.clearRect(0,0,W,H);P.forEach(p=>{p.y+=p.v;p.a+=.012;if(p.y>H+6){p.y=-6;p.x=Math.random()*W}const x=p.x+Math.sin(p.a*.6)*7;if(p.s){const k=4.4+p.r*1.9,m=Math.max(W*.05,(W-1240)/2+W*.05),f=W<700?.75:x>m&&x<W-m?.6:1;g.fillStyle=`rgba(${p.c},${f*(.46+.36*(1+Math.sin(p.a*2))/2)})`;g.beginPath();for(let i=0;i<8;i++){const q=i%2?k*.28:k,z=i*Math.PI/4;g.lineTo(x+Math.cos(z)*q,p.y+Math.sin(z)*q)}g.fill()}else{g.fillStyle='rgba(255,255,255,.95)';g.beginPath();g.arc(x,p.y,p.r,0,7);g.fill()}})};
+ const size=()=>{const d=Math.min(devicePixelRatio||1,2);W=innerWidth;H=innerHeight;cv.width=W*d;cv.height=H*d;g.setTransform(d,0,0,d,0,0);P=Array.from({length:W<700?18:48},(_,i)=>({x:Math.random()*W,y:Math.random()*H,s:i%4===0,c:'70,76,150',r:.8+Math.random()*1.5,v:.1+Math.random()*.25,a:Math.random()*6.3}))};
+ const paint=()=>{g.clearRect(0,0,W,H);P.forEach(p=>{p.y+=p.v;p.a+=.012;if(p.y>H+6){p.y=-6;p.x=Math.random()*W}const x=p.x+Math.sin(p.a*.6)*7;if(p.s){const k=3.4+p.r*1.4,m=Math.max(W*.05,(W-1240)/2+W*.05),f=W<700?.75:x>m&&x<W-m?.6:1;g.fillStyle=`rgba(${p.c},${f*(.3+.22*(1+Math.sin(p.a*2))/2)})`;g.beginPath();for(let i=0;i<8;i++){const q=i%2?k*.28:k,z=i*Math.PI/4;g.lineTo(x+Math.cos(z)*q,p.y+Math.sin(z)*q)}g.fill()}else{g.fillStyle='rgba(255,255,255,.7)';g.beginPath();g.arc(x,p.y,p.r,0,7);g.fill()}})};
  const loop=t=>{requestAnimationFrame(loop);if(t-last<32||document.hidden||now==='home'&&scrollY<innerHeight*.4)return;last=t;paint()};
  addEventListener('resize',()=>{size();if(calm)paint()});size();calm?paint():requestAnimationFrame(loop)}
 
