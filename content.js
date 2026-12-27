@@ -224,7 +224,8 @@ window.SITE = {
   "text": "Agarwood is the dark, scented wood that attar is made from. In February 2024 the whole CST201 class travelled from BRAC University to Moulvibazar, Sylhet, to learn about it. The class split into teams for the interviews. This story, by the team of Tanha and Afia, follows the wood from the tree to the oil, through the traders and workers who handle it.",
   "credit": "Made with Afia Sayara. 8 minutes 36 seconds, with English subtitles.",
   "photos": [
-   {"image": "film1.webp", "caption": "A conversation about what the visit revealed"},
+   {"image": "film6.webp", "caption": "On what the industry needs: a lab for quality control"},
+   {"image": "film5.webp", "caption": "After the visit, a talk about what it revealed"},
    {"image": "film2.webp", "caption": "Women separate the dark wood from the pale, piece by piece"},
    {"image": "film3.webp", "caption": "Split agarwood. The dark marks are the precious part"},
    {"image": "film4.webp", "caption": "The team with the people who shared their work"}
@@ -232,28 +233,28 @@ window.SITE = {
  },
  "posters": [
   {
-   "title": "Class 9 Science",
-   "image": "post1.webp"
+   "title": "Class 10 has left the station: cover for the class 10 Science film",
+   "image": "cover1.webp"
   },
   {
-   "title": "Class 9 Business Studies",
-   "image": "post2.webp"
+   "title": "Come along for the class 9 tour: cover for the class 9 film",
+   "image": "cover2.webp"
   },
   {
-   "title": "Class 9 Bangla, English, ICT and Math",
-   "image": "post3.webp"
+   "title": "Can't remember what you study? Cover for a study film",
+   "image": "cover3.webp"
   },
   {
-   "title": "Live class screen: short break",
-   "image": "scr1.webp"
+   "title": "Course card: class 9 Science subjects",
+   "image": "screen1.webp"
   },
   {
-   "title": "Live class screen: starting in 5 minutes",
-   "image": "scr2.webp"
+   "title": "Live class screen: refreshment break",
+   "image": "screen2.webp"
   },
   {
-   "title": "Live class screen: prayer break",
-   "image": "scr3.webp"
+   "title": "Live class screen: end of today's class",
+   "image": "screen3.webp"
   }
  ],
  "slides": [
