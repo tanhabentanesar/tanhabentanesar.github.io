@@ -29,7 +29,7 @@ window.SITE = {
  },
  "analyticsId": "G-Q95X9J7BKR",
  "intro": {
-  "research": "I listen to young people whose homes were taken by the river, and study what disappears along with the land.",
+  "research": "I listen to adolescents whose homes were taken by the river, and study what disappears along with the land.",
   "work": "I coordinate learning programs from the first plan to the last class, bringing people, content and timelines together.",
   "creative": "I turn lessons and campaigns into things students want to watch, click and share.",
   "credentials": "My education, my training, and a recommendation from the founder of YSSE.",
@@ -185,7 +185,7 @@ window.SITE = {
   },
   {
    "title": "Tools and languages",
-   "text": "Word, Excel, PowerPoint, Access, Google Sheets, Canva. Bangla (native) and English"
+   "text": "Word, Excel, PowerPoint, Access, Google Sheets, Canva. ChatGPT, Gemini and Claude for drafting, background research and spreadsheet work. Bangla (native) and English"
   }
  ],
  "reels": [
@@ -214,6 +214,12 @@ window.SITE = {
    "poster": "r28_1.webp"
   }
  ],
+ "film": {
+  "youtube": "v3V02Ek34fQ",
+  "title": "In search of the precious black diamond treasure of fragrance",
+  "text": "Agarwood is the dark, scented wood that attar is made from. For a course at BRAC University (CST201), Afia and I went to Moulvibazar, Sylhet, and talked to the people who work with it. This is the video story we made together.",
+  "credit": "Made with Afia Sayara. 8 minutes 36 seconds, with English subtitles."
+ },
  "posters": [
   {
    "title": "Class 9 Science",
