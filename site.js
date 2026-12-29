@@ -51,13 +51,8 @@ cv:()=>{const r=(b,i,d)=>`<div class="row"><span><b>${e(b)}</b> | <i>${e(i)}</i>
 ${S.film?`<p><a href="https://youtu.be/${e(S.film.youtube)}">Video story on agarwood and attar, Moulvibazar, Sylhet</a>, course project (CST201) by a team of two</p>`:''}
 <h2>Training</h2><ul>${S.training.map(x=>`<li>${e(x.title)}, ${e(x.text)}</li>`).join('')}</ul><h2>Leadership</h2><ul>${S.leadership.map(x=>`<li><b>${e(x.title)}</b>. ${e(x.text)}</li>`).join('')}</ul><h2>References</h2><div class="rf">${S.references.map(x=>`<p><b>${e(x.name)}</b><br>${e(x.title)}<br><a href="mailto:${e(x.email)}">${e(x.email)}</a></p>`).join('')}</div></div></div>`},
 contact:()=>`<div class="ct"><div class="w"><div class="cl"><h1 data-type>Let’s talk</h1><p data-type>${e(S.intro.contact)}</p><div class="pb"><svg class="pw" viewBox="0 0 480 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 62C60 20 90 20 140 56s100 40 150 0 100-30 190 10"/><path d="M0 78c60-42 90-42 140-6s100 40 150 0 100-30 190 10"/></svg>${[['Email',mail,''],['LinkedIn',L(C.linkedin),''],...(C.facebook?[['Facebook',L(C.facebook),'']]:[]),['CV','#cv','']].map((x,n)=>`<a class="s${n}" href="${x[1]}"><i aria-hidden="true">${LOGO[x[0]]}</i><span>${x[0]}</span></a>`).join('')}</div><p class="em"><a href="${e(mail)}">${e(C.email)}</a><button id="cp" type="button">Copy</button></p></div>
-<div class="lw"><form class="lt" id="lt" novalidate><h2>Write a letter</h2><p>${C.letterbox?"No need to open an email. It lands straight in my inbox.":"Write it here. It opens in your email, ready to send."}</p>
-<fieldset><legend>What is it about?</legend><div>${['Research','A paper to read','A role or project','Just a hello'].map((x,n)=>`<label><input type="radio" name="topic" value="${x}"${n?'':' checked'}><span>${x}</span></label>`).join('')}</div></fieldset>
-<div class="l2"><label for="ln">Your name<input id="ln" name="name" autocomplete="name" maxlength="80" required></label><label for="le">Your email<input id="le" name="email" type="email" autocomplete="email" maxlength="120" required></label></div>
-<label for="lm">Your message<textarea id="lm" name="message" rows="4" maxlength="4000" placeholder="Dear Tanha," required></textarea></label>
-<input class="hp" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
-<p class="er" id="ler" role="alert"></p><div class="lb"><button class="btn d" id="ls" type="submit">${C.letterbox?"Send the letter":"Continue to email"}</button></div></form>
-<div class="sn" id="sn" tabindex="-1" hidden><svg viewBox="0 0 600 260" aria-hidden="true"><g class="bt"><path d="M-78 0h156l-34 40h-88z" fill="#fbfaff"/><path d="M-44 0L0-66 44 0z" fill="#d9e4f4"/><path d="M0-66V0h44z" fill="#b9c8e6"/><path d="M-78 0l34 40L0 0zM78 0L44 40 0 0z" fill="#e6ebf7"/></g><path class="wa" d="M-60 170q55-16 110 0t110 0 110 0 110 0 110 0 110 0 110 0v100H-60z" fill="#22305f"/><path class="wa w2" d="M-60 196q55-14 110 0t110 0 110 0 110 0 110 0 110 0 110 0v80H-60z" fill="#121c40"/></svg><h2>Your letter is on its way</h2><p>Thank you for writing. A reply will come to your email.</p><button class="btn" id="la" type="button">Write another letter</button></div></div></div></div>`};
+<form class="ms" id="lt" novalidate><h2>Send a message</h2><div class="fd"><label class="f1"><input name="name" autocomplete="name" maxlength="80" placeholder=" " required><span>Name</span></label><label class="f1"><input name="email" type="email" autocomplete="email" maxlength="120" placeholder=" " required><span>Email</span></label><label class="f2"><textarea name="message" rows="1" maxlength="4000" placeholder=" " required></textarea><span>Message</span></label><button class="go" id="ls" type="submit"><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d="M2.500 13h19l-4.500 5.500H7zM7 13l5-8.500L17 13M12 4.500V13"/></svg></i><b>Send</b></button></div><input class="hp" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true"><p class="er" id="ler" role="status"></p></form></div>
+<div class="rv2" id="rv2" aria-hidden="true"><svg class="ln" viewBox="0 0 1600 90" preserveAspectRatio="none"><path d="M0 40q50-16 100 0t100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0"/><path d="M0 56q50-14 100 0t100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0"/><path d="M0 72q50-12 100 0t100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0"/></svg><svg class="bo" viewBox="-80 -70 160 112"><path d="M-78 0h156l-34 40h-88z" fill="#8fa3dc"/><path d="M-44 0L0-66 44 0z" fill="#bccbf2"/><path d="M0-66V0h44z" fill="#7285c4"/><path d="M-78 0l34 40L0 0z" fill="#a7b8ea"/><path d="M78 0L44 40 0 0z" fill="#6476b5"/></svg></div></div>`};
 const name={home:'Home',research:'Research',work:'Work',creative:'Creative',credentials:'Credentials',cv:'My CV',contact:'Contact'},order=Object.keys(name);
 $('main').innerHTML=order.map(k=>`<section class="view" id="v-${k}">${views[k]()}</section>`).join('');
 $('yr').textContent=new Date().getFullYear();
@@ -145,23 +140,22 @@ document.addEventListener('click',v=>{const b=v.target.closest('[data-full]');if
  const y=v.target.closest('[data-yt]');if(y){const f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+encodeURIComponent(y.dataset.yt)+'?autoplay=1&rel=0';f.title=S.film.title;f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';y.parentElement.replaceChildren(f)}
  const p=v.target.closest('[data-vid]');if(p){stop();const m=document.createElement('video');m.src=p.dataset.vid;m.controls=m.playsInline=true;m.poster=p.parentElement.querySelector('img').src;p.parentElement.replaceChildren(m);m.play().catch(()=>{})}});
 $('dlg').addEventListener('click',v=>{if(v.target===$('dlg'))$('dlg').close()});
-// the letter: sent to her inbox; if that fails nothing is lost, the visitor can send it by email
-{const f=$('lt'),er=$('ler'),sn=$('sn'),bt=$('ls'),q=n=>f.elements[n];
- const say=(m,x)=>{er.textContent=m?tr(m):'';if(x){const l=document.createElement('a');l.href=x;l.textContent=tr('Send it by email instead');er.append(' ',l)}};
- document.addEventListener('click',v=>{const a=v.target.closest('[data-read]');if(!a)return;sn.hidden=true;f.hidden=false;setTimeout(()=>{f.scrollIntoView({block:'start'});scrollBy(0,-90)},900);q('topic').value='A paper to read';if(!q('message').value.trim())q('message').value=(LG==='bn'?'এই লেখাটি পড়তে চাই: ':'I would like to read: ')+a.dataset.read+'\n\n'});
+// a message goes straight to her inbox and the boat sails; if it cannot, nothing written is lost
+{const f=$('lt'),er=$('ler'),bt=$('ls'),bb=A('b',bt)[0],rv=$('rv2'),q=n=>f.elements[n];
+ const say=(m,x,ok)=>{er.className='er'+(ok?' ok':'');er.textContent=m?tr(m):'';if(x){const l=document.createElement('a');l.href=x;l.textContent=tr('Send it by email instead');er.append(' ',l)}};
+ const fit=()=>{const m=q('message');m.style.height='auto';m.style.height=Math.min(m.scrollHeight,190)+'px'};f.addEventListener('input',v=>{v.target.removeAttribute('aria-invalid');fit();if(er.textContent)say('')});
+ document.addEventListener('click',v=>{const a=v.target.closest('[data-read]');if(!a)return;if(!q('message').value.trim())q('message').value=(LG==='bn'?'এই লেখাটি পড়তে চাই: ':'I would like to read: ')+a.dataset.read;setTimeout(()=>{fit();if(innerWidth<900)f.scrollIntoView({block:'center'})},900)});
  f.addEventListener('submit',async v=>{v.preventDefault();say('');
   const bad=['name','email','message'].find(n=>!q(n).value.trim()||!q(n).checkValidity());['name','email','message'].forEach(n=>q(n).setAttribute('aria-invalid',n===bad));
-  if(bad){say({name:'Please add your name.',email:'Please check the email address, so a reply can reach you.',message:'Please write a few words first.'}[bad]);q(bad).focus();return}
-  if(q('_honey').value)return;
-  const d={name:q('name').value.trim(),email:q('email').value.trim(),topic:q('topic').value,message:q('message').value.trim()};
-  const by=mail+'?subject='+encodeURIComponent(d.topic+': a letter from '+d.name)+'&body='+encodeURIComponent(d.message+'\n\n'+d.name+'\n'+d.email);
-  if(!C.letterbox){location.href=by;say('If your email did not open, write to tanha.benta.nesar@gmail.com. Your letter is still here.');return}
-  bt.disabled=true;bt.textContent=tr('Sending');let ok=false;
-  try{const c=new AbortController(),k=setTimeout(()=>c.abort(),25000),r=await fetch(C.letterbox,{method:'POST',body:JSON.stringify(d),signal:c.signal});clearTimeout(k);ok=(await r.json()).ok===true}catch{}
-  bt.disabled=false;bt.textContent=tr('Send the letter');
-  if(!ok){say('This did not go through. Your letter is still here.',by);return}
-  f.classList.add('fold');setTimeout(()=>{f.hidden=true;f.classList.remove('fold');f.reset();sn.hidden=false;sn.scrollIntoView({block:'center',behavior:calm?'auto':'smooth'});sn.focus({preventScroll:true})},calm?0:620)});
- $('la').addEventListener('click',()=>{sn.hidden=true;f.hidden=false;q('name').focus()})}
+  if(bad){say({name:'Please add your name.',email:'Please check the email address.',message:'Please write a message.'}[bad]);q(bad).focus();return}
+  if(q('_honey').value||bt.disabled)return;
+  const d={name:q('name').value.trim(),email:q('email').value.trim(),message:q('message').value.trim()};
+  bt.disabled=true;bb.textContent=tr('Sending');let ok=false;
+  try{const c=new AbortController(),k=setTimeout(()=>c.abort(),30000),r=await fetch(C.letterbox,{method:'POST',body:JSON.stringify(d),signal:c.signal});clearTimeout(k);ok=(await r.json()).ok===true}catch{}
+  bt.disabled=false;bb.textContent=tr('Send');
+  if(!ok){say('The message could not be sent. It is still here.',mail+'?subject='+encodeURIComponent('Message from '+d.name)+'&body='+encodeURIComponent(d.message+'\n\n'+d.name+'\n'+d.email));return}
+  f.reset();fit();say('Message sent. Thank you, a reply will come to your email.','',true);if(innerWidth<900)rv.scrollIntoView({block:'end',behavior:calm?'auto':'smooth'});if(!calm){rv.classList.remove('sail');void rv.offsetWidth;rv.classList.add('sail')}});
+ rv.addEventListener('animationend',v=>{if(v.animationName==='sail')rv.classList.remove('sail')})}
 $('cp').addEventListener('click',()=>{const b=$('cp');(navigator.clipboard?navigator.clipboard.writeText(C.email):Promise.reject()).then(()=>b.textContent=tr('Copied'),()=>b.textContent=tr('Select and copy'));setTimeout(()=>b.textContent=tr('Copy'),2200)});
 
 // on her own web address only: CV as PDF, and visitor counting
