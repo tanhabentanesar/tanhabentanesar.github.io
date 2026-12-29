@@ -308,14 +308,14 @@ const D={
 "Sending": "পাঠানো হচ্ছে",
 "Please add your name.": "আপনার নাম লিখুন।",
 "Send it by email instead": "ইমেইলে পাঠান",
-"Send a message": "মেসেজ পাঠান",
 "Name": "নাম",
 "Message": "মেসেজ",
 "Send": "পাঠান",
 "Please check the email address.": "ইমেইল ঠিকানাটা একবার দেখে নিন।",
 "Please write a message.": "মেসেজ লিখুন।",
 "The message could not be sent. It is still here.": "মেসেজটি পাঠানো যায়নি। লেখাটা এখানেই আছে।",
-"Message sent. Thank you, a reply will come to your email.": "মেসেজ পৌঁছে গেছে। ধন্যবাদ, উত্তর আপনার ইমেইলে যাবে।"
+"Send me a message": "আমাকে মেসেজ পাঠান",
+"Message sent. Thank you!": "মেসেজ পৌঁছে গেছে। ধন্যবাদ!"
 };
 let LG='en';
 const bnum=t=>String(t).replace(/\d/g,d=>'০১২৩৪৫৬৭৮৯'[d]);
