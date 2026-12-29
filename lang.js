@@ -304,7 +304,28 @@ const D={
 "A house has a price. A field, a friendship and a grave do not. That is where grief, identity and belonging meet.": "ঘরের একটা দাম হয়। মাঠ, বন্ধুত্ব আর কবরের হয় না। শোক, পরিচয় আর আপনত্ব সেখানেই এসে মেলে।",
 "A co-authored book chapter in development. The abstract was selected from over 120 submissions, for a volume of at most 12 chapters.": "সহলেখকের সঙ্গে একটি বইয়ের অধ্যায়, কাজ চলছে। ১২০টির বেশি লেখা থেকে সারসংক্ষেপটি নির্বাচিত। বইটিতে অধ্যায় থাকবে সর্বোচ্চ ১২টি।",
 "Research by heart, programs by day": "মনে গবেষণা, দিনে প্রোগ্রাম",
-"Project Executive at 10 Minute School, and open to research and program roles.": "টেন মিনিট স্কুলে প্রজেক্ট এক্সিকিউটিভ। গবেষণা ও প্রোগ্রামের কাজে আগ্রহী।"
+"Project Executive at 10 Minute School, and open to research and program roles.": "টেন মিনিট স্কুলে প্রজেক্ট এক্সিকিউটিভ। গবেষণা ও প্রোগ্রামের কাজে আগ্রহী।",
+"Write a letter": "একটা চিঠি লিখুন",
+"No need to open an email. It lands straight in my inbox.": "আলাদা করে ইমেইল খুলতে হবে না। চিঠিটা সরাসরি আমার ইনবক্সে পৌঁছাবে।",
+"What is it about?": "কী নিয়ে লিখছেন?",
+"A paper to read": "কোনো লেখা পড়তে চাই",
+"A role or project": "কাজ বা প্রজেক্ট",
+"Just a hello": "শুধু কুশল জানাতে",
+"Your name": "আপনার নাম",
+"Your email": "আপনার ইমেইল",
+"Your message": "আপনার কথা",
+"Dear Tanha,": "প্রিয় তানহা,",
+"Send the letter": "চিঠি পাঠান",
+"Sending": "পাঠানো হচ্ছে",
+"Delivered by FormSubmit": "FormSubmit-এর মাধ্যমে পৌঁছায়",
+"Your letter is on its way": "আপনার চিঠি রওনা হয়েছে",
+"Thank you for writing. A reply will come to your email.": "লেখার জন্য ধন্যবাদ। উত্তর আপনার ইমেইলে যাবে।",
+"Write another letter": "আরেকটা চিঠি লিখুন",
+"Please add your name.": "আপনার নামটা লিখুন।",
+"Please check the email address, so a reply can reach you.": "ইমেইল ঠিকানাটা একবার দেখে নিন, যেন উত্তর পৌঁছায়।",
+"Please write a few words first.": "আগে দু-এক লাইন লিখুন।",
+"This did not go through. Your letter is still here.": "চিঠিটা পাঠানো যায়নি। লেখাটা এখানেই আছে।",
+"Send it by email instead": "ইমেইলে পাঠান"
 };
 let LG='en';
 const bnum=t=>String(t).replace(/\d/g,d=>'০১২৩৪৫৬৭৮৯'[d]);
@@ -312,7 +333,7 @@ const tr=t=>{if(LG!=='bn'||t==null)return t;const k=String(t).replace(/\s+/g,' '
 // every piece of text remembers its English, so the page can go back
 const walk=root=>{if(LG==='en'&&!walk.used)return;const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement.closest('script,style,#v-cv,[data-x],#ty,#nxt,#mb,#lgb,#pcap,#em,#el,#yr,#d30,#dc')?2:1});const a=[];while(w.nextNode())a.push(w.currentNode);
  a.forEach(n=>{n.en??=n.nodeValue;if(!n.en.trim())return;const v=tr(n.en);n.nodeValue=v===n.en?v:(/^\s/.test(n.en)?' ':'')+v+(/\s$/.test(n.en)?' ':'')});
- root.querySelectorAll('input[placeholder]').forEach(x=>{x.ph??=x.placeholder;x.placeholder=tr(x.ph)})};
+ root.querySelectorAll('[placeholder]').forEach(x=>{x.ph??=x.placeholder;x.placeholder=tr(x.ph)})};
 // the site always opens in English; Bangla only when a visitor asks for it
 const setLang=l=>{LG=l;walk.used=true;document.documentElement.lang=l;walk(document.body);document.querySelectorAll('[data-x]').forEach(h=>resplit(h,tr(h.dataset.x)));const b=document.getElementById('lgb');b.textContent=l==='bn'?'English':'বাংলা';b.lang=l==='bn'?'en':'bn';b.setAttribute('aria-label',l==='bn'?'Read this site in English':'Read this site in Bangla');onLang();eroLang()};
 addEventListener('DOMContentLoaded',()=>{document.getElementById('lgb').addEventListener('click',()=>setLang(LG==='bn'?'en':'bn'));});
