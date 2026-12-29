@@ -317,7 +317,6 @@ const D={
 "Dear Tanha,": "প্রিয় তানহা,",
 "Send the letter": "চিঠি পাঠান",
 "Sending": "পাঠানো হচ্ছে",
-"Delivered by FormSubmit": "FormSubmit-এর মাধ্যমে পৌঁছায়",
 "Your letter is on its way": "আপনার চিঠি রওনা হয়েছে",
 "Thank you for writing. A reply will come to your email.": "লেখার জন্য ধন্যবাদ। উত্তর আপনার ইমেইলে যাবে।",
 "Write another letter": "আরেকটা চিঠি লিখুন",
@@ -325,7 +324,10 @@ const D={
 "Please check the email address, so a reply can reach you.": "ইমেইল ঠিকানাটা একবার দেখে নিন, যেন উত্তর পৌঁছায়।",
 "Please write a few words first.": "আগে দু-এক লাইন লিখুন।",
 "This did not go through. Your letter is still here.": "চিঠিটা পাঠানো যায়নি। লেখাটা এখানেই আছে।",
-"Send it by email instead": "ইমেইলে পাঠান"
+"Send it by email instead": "ইমেইলে পাঠান",
+"Write it here. It opens in your email, ready to send.": "এখানে লিখুন। লেখাটা আপনার ইমেইলে খুলবে, পাঠানোর জন্য তৈরি।",
+"Continue to email": "ইমেইলে যান",
+"If your email did not open, write to tanha.benta.nesar@gmail.com. Your letter is still here.": "ইমেইল না খুললে tanha.benta.nesar@gmail.com ঠিকানায় লিখুন। আপনার লেখাটা এখানেই আছে।"
 };
 let LG='en';
 const bnum=t=>String(t).replace(/\d/g,d=>'০১২৩৪৫৬৭৮৯'[d]);

@@ -25,6 +25,7 @@ window.SITE = {
   "email": "tanha.benta.nesar@gmail.com",
   "linkedin": "https://www.linkedin.com/in/tanha-benta-nesar-b0775b315",
   "facebook": "https://www.facebook.com/share/1nKL8tf7q4/",
+  "letterbox": "",
   "certificates": "https://drive.google.com/drive/folders/1Rl0O6vayjCDEvW7F3q5NJ6jK7stF1UDr?usp=sharing"
  },
  "analyticsId": "G-Q95X9J7BKR",
